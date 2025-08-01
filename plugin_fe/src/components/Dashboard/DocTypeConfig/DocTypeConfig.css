@@ -1,0 +1,27 @@
+.doc-type-text {
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.show-total-index-count {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+#total-index-count-text {
+    box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.25), 0 0px 5px rgba(0, 0, 0, 0.25);
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+.doc-type-loading-wrapper {
+    width: 64px;
+    scale: 0.5;
+}
+
+.doc-type-loading {
+    margin-left: -25px;
+}

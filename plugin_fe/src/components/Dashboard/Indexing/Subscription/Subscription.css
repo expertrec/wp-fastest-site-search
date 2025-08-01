@@ -1,0 +1,30 @@
+.status {
+    font-size: 18px;
+    padding: 3px;
+    border-radius: 25%;
+    width: 235px;
+    background-color: gold;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.status-over {
+    background-color: red;
+    color: white;
+}
+
+.paid {
+    background-color: #4BB543;
+    color: white;
+    margin-top: 15px;
+}
+
+.trial-days {
+    padding-top: 18px;
+    font-size: medium;
+}
+
+.payment-link {
+    display: block;
+    margin-top: 20px;
+}

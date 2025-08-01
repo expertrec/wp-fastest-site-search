@@ -1,0 +1,42 @@
+.plugin_settings  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.plugin_settings_key   {
+    font-size: large;
+    font-weight: 600;
+    display: flex;
+    margin-top: 50px;
+    flex-direction: column;
+}
+
+#api_key, #secret_key {
+    background-color: black;
+    width: 500px;
+    padding: 5px 15px;
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+}
+
+.left-align-Control-switches {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.mode-toggles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.mode-toggle-item {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+}

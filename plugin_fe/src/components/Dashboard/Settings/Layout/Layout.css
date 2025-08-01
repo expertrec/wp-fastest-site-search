@@ -1,0 +1,83 @@
+#search-page {
+    text-align: center;
+}
+
+.search-page-info {
+    margin-top: 75px;
+}
+
+.search-page-menu-info {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.search-page-menu-info-icon {
+    font-size: x-large;
+    margin: 0 5px 0 10px;
+}
+
+#search-page input[type="text"]#filled-size-normal {
+    background: none;
+    padding: 4px 0 5px;
+    min-height: 1.4375em;
+}
+
+.search-page-text-fields-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-left: 39px;
+    margin-top: 20px;
+    gap: 25px;
+}
+
+#search-page .MuiInput-underline {
+    width: 300px !important;
+}
+
+.search-page-url {
+    text-align: left;
+    font-size: medium;
+    margin-left: 10px;
+}
+
+label#search-page-select-label {
+    font-size: x-large;
+    line-height: 1;
+}
+
+#search-page legend {
+    font-size: 18px;
+}
+
+li.Mui-selected {
+    background: #bcf5bc !important;
+}
+
+#search-page .Mui-focused {
+    color: #1FAF28 !important;
+}
+
+#search-page .Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #1FAF28 !important;
+}
+
+#search-page .MuiInput-underline:after {
+    border-bottom: 2px solid #1FAF28 !important;
+}
+
+#search-page .Mui-error {
+    color: #d32f2f !important;
+}
+
+#search-page .Mui-error:before,
+#search-page .Mui-error:after {
+    border-bottom-color: #d32f2f !important;
+}
+
+#serach-result-url {
+    letter-spacing: normal;
+    text-decoration: none;
+    color: #007bff;
+    word-break: break-all;
+}

@@ -1,0 +1,125 @@
+.mar-top {
+    margin-top: 25px;
+}
+
+.App-loading {
+    background: white;
+    margin: 25px 25px 0 0;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    padding-top: 150px;
+}
+
+.MuiButton-containedWarning {
+    background-image: linear-gradient(to bottom right, #f8743b, orange);
+    text-transform: none !important;
+}
+
+.Mui-disabled {
+    background: #f0f0f1;
+    color: black;
+}
+
+.notistack-SnackbarContainer {
+    margin-top: 50px;
+}
+
+.show-loading-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.MuiTooltip-tooltip {
+    max-width: none !important;
+    background-color: #36f !important;
+    color: white !important;
+    font-size: 14px !important;
+}
+
+.MuiTooltip-arrow {
+    color: #36f !important;
+}
+
+/* below CSS are common to 
+=> Search Settings menu 
+=> Merchandising menu
+=> AI Features menu
+*/
+.feature {
+    text-align: center;
+}
+
+.feature-item-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.feature-content {
+    padding: 15px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.25), 0 0px 5px rgba(0, 0, 0, 0.25), inset 17px 23px 15px 1px rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-item-content {
+    flex: 0 0 50%;
+    padding: 15px;
+    display: flex;
+}
+
+.feature-item-content-icon {
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: -10px;
+}
+
+.feature-title {
+    margin: 0;
+    border-bottom: 1px solid lightgrey;
+    padding: 15px 0;
+}
+
+.feature-item-content-text {
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-size: medium;
+}
+
+.feature-link {
+    color: #36f;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: large;
+}
+
+.feature-link:hover {
+    color: green;
+}
+
+.ai-feature-support {
+    width: fit-content;
+    align-self: center;
+    text-transform: none !important;
+}
+
+/* below CSS are common to
+ transfer list in 'Custom Post Type' 
+ 'Custom Attribute' menus
+*/
+@media (max-width: 1250px) {
+    .transfer-list-container-resposive {
+        display: flex;
+    }
+
+    .transfer-list-resposive {
+        width: 40%;
+    }
+}

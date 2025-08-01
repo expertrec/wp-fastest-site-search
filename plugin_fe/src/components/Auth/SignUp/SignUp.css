@@ -1,0 +1,151 @@
+.phone-number {
+    box-shadow: 0 0 5px rgba(0, 0, 0, .25), 0 0 5px rgba(0, 0, 0, .25), inset 17px 23px 15px 1px hsla(0, 0%, 100%, .1);
+    border-radius: 4px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.phone-number .input-required {
+    margin-right: 25px;
+}
+
+.PhoneInput {
+    width: 100%;
+}
+
+.PhoneInputInput {
+    width: 100%;
+    min-height: 50px !important;
+    box-shadow: none !important;
+    border-left: 1px solid rgb(84 105 212 / 0.5) !important;
+    border-top: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    border-radius: unset !important;
+}
+
+.PhoneInputCountry {
+    margin-left: 10px;
+}
+
+input[type='tel'] {
+    font-size: 15px;
+}
+
+/* to center the backdrop
+use 957px beacuse the wordpress menu minimized below 957px screen size */
+@media (min-width: 957px) {
+    #login-backdrop {
+        transform: translateX(80px);
+    }
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.signup-instruction {
+    font-size: 16px;
+    font-weight: 600;
+    color: #36f;
+    display: block;
+    animation: blink 1.5s infinite;
+}
+
+.login-heading {
+    font-size: x-large;
+    color: #70757f;
+}
+
+.login-with-email {
+    color: #70757f;
+    font-size: medium;
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+}
+
+.line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #ccc;
+    margin: 0 10px;
+}
+
+.otp-email-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.email-for-otp {
+    text-align: left;
+    color: #95959c;
+    font-size: large;
+    font-weight: 700;
+}
+
+.otp-container {
+    display: flex;
+    justify-content: center;
+}
+  
+.otp-input {
+    width: 28px !important;
+    height: 20px;
+    margin: 0 5px;
+    font-size: 18px;
+    color: black;
+}
+
+.otp-input-div {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.otp-input-label {
+    font-size: medium;
+    margin-right: 10px;
+    font-size: 15px;
+    color: #1976d2;
+}
+
+.resend-otp {
+    color: #122299;
+    font-weight: bold;
+}
+
+.resend-otp-button:hover {
+    cursor: pointer;
+}
+
+.collapse-back {
+    display: flex;
+    width: 100%
+}
+
+
+.otp-info{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.otp-info-text {
+    margin-left: 5px;
+    font-size: 14px;
+}

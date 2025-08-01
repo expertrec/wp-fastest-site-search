@@ -1,0 +1,22 @@
+// this is for removing console.log in production mode
+{
+    "plugins": [
+        "transform-remove-console"
+    ]
+}
+
+
+// this is for removing console.log in production mode except error and warn
+// {
+//     "plugins": [
+//         [
+//             "transform-remove-console",
+//             {
+//                 "exclude": [
+//                     "error",
+//                     "warn"
+//                 ]
+//             }
+//         ]
+//     ]
+// }

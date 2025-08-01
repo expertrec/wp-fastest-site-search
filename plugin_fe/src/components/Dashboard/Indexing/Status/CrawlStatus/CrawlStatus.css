@@ -1,0 +1,32 @@
+.crawl-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    flex-grow: 1;
+}
+
+.pages-crawled-count {
+    font-size: xx-large;
+    color: #36f;
+}
+
+.success_bar {
+    margin-top: 10px;
+    border-top: 2px solid #4BB543;
+    border-bottom: 2px solid #4BB543;
+    width: 50%;
+}
+
+.wait_bar {
+    margin-top: 10px;
+    border-top: 2px solid gold;
+    border-bottom: 2px solid gold;
+    width: 50%;
+}
+
+.stop_bar {
+    margin-top: 10px;
+    border-top: 2px solid red;
+    border-bottom: 2px solid red;
+    width: 50%;
+}
