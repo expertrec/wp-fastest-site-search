@@ -65,9 +65,7 @@ The built files are copied to `plugin_be/assets/js/` for integration with the Wo
 
 The following minified files are generated from this source code:
 
-- `plugin_be/assets/js/main.js` - Main React application
-- `plugin_be/assets/js/deactivate.js` - Deactivation form (readable JavaScript)
-- `plugin_be/assets/js/post-api.js` - API utilities (readable JavaScript)
+- `assets/js/main.js` - Main React application (generated from React source code)
 
 ## Development Guidelines
 
